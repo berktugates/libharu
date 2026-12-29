@@ -1,12 +1,14 @@
 Installation
 ------------
 
-Installing libHaru on Linux/Unix is as easy as this:
-./configure && make && make install
+Installing libHaru on Linux/Unix requires CMake 3.10 or newer and a C compiler.
+From a Git checkout or source archive, run:
 
-If you're using a Git checkout or a Github tarball, 
-don't forget to run ./buildconf.sh in order to create 
-./configure script.
+    mkdir -p build
+    cd build
+    cmake ..
+    cmake --build .
+    cmake --build . --target install
 
 See more detailed instructions here:
 https://github.com/libharu/libharu/wiki/Installation
